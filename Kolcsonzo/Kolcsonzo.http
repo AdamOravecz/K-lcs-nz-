@@ -1,0 +1,6 @@
+@Kolcsonzo_HostAddress = http://localhost:5139
+
+GET {{Kolcsonzo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
